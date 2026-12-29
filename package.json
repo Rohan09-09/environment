@@ -1,0 +1,26 @@
+{
+  "name": "environment",
+  "version": "0.6.5",
+  "description": "Reference architecture & tested core modules for Environment — one workspace for every app server, local AI coding, ToolSearch token efficiency, zero-trust approvals, and PC + phone sync.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rohan Singh",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "tsx src/demo.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
