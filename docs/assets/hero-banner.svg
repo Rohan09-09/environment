@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540">
+  <defs>
+    <radialGradient id="bgGlow1" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="20%" cy="25%" r="40%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="lineCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="lineGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="540" rx="20" fill="#090D16"/>
+  <rect width="1280" height="540" rx="20" fill="url(#dots)"/>
+  <rect width="1280" height="540" rx="20" fill="url(#bgGlow1)"/>
+  <rect width="1280" height="540" rx="20" fill="url(#bgGlow2)"/>
+  <rect x="1" y="1" width="1278" height="538" rx="19" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left Copy -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+    <rect x="76" y="138" width="186" height="30" rx="15" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <circle cx="94" cy="153" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="108" y="158" font-size="12" font-weight="600" fill="#7DD3FC" letter-spacing="0.8">PRIVATE · v0.6.5</text>
+
+    <text x="74" y="246" font-size="82" font-weight="800" fill="#F8FAFC" letter-spacing="-2.5">environment</text>
+    <text x="76" y="294" font-size="24" font-weight="400" fill="#94A3B8">One Screen. Every Server. Zero Wasted Tokens.</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(76, 332)" font-size="14" font-weight="600">
+      <rect x="0" y="0" width="104" height="36" rx="18" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="52" y="23" text-anchor="middle" fill="#E0F2FE">Local AI</text>
+
+      <rect x="116" y="0" width="124" height="36" rx="18" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="178" y="23" text-anchor="middle" fill="#D1FAE5">ToolSearch</text>
+
+      <rect x="252" y="0" width="124" height="36" rx="18" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.5"/>
+      <text x="314" y="23" text-anchor="middle" fill="#E0E7FF">Zero-Trust</text>
+
+      <rect x="388" y="0" width="132" height="36" rx="18" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <text x="454" y="23" text-anchor="middle" fill="#EDE9FE">PC + Phone</text>
+    </g>
+
+    <text x="76" y="422" font-size="14" fill="#64748B">540,000 → 27,000 tokens (-95%)  ·  1,119 unit tests  ·  402 E2E checks</text>
+  </g>
+
+  <!-- Right Triangle Network (Animated) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+    <!-- Connecting paths -->
+    <path id="pTopCenter" d="M 960 156 L 960 282" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <path id="pLeftCenter" d="M 806 382 L 920 318" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="2"/>
+    <path id="pRightCenter" d="M 1114 382 L 1000 318" fill="none" stroke="#34D399" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M 852 162 C 770 220, 748 290, 768 352" fill="none" stroke="#475569" stroke-dasharray="5 6" stroke-width="1.5"/>
+    <path d="M 1068 162 C 1150 220, 1172 290, 1152 352" fill="none" stroke="#475569" stroke-dasharray="5 6" stroke-width="1.5"/>
+
+    <!-- Animated glowing signal pulses -->
+    <circle r="4.5" fill="#38BDF8" filter="url(#glow)">
+      <animateMotion dur="2.2s" repeatCount="indefinite" path="M 960 156 L 960 282"/>
+    </circle>
+    <circle r="4.5" fill="#A78BFA" filter="url(#glow)">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 806 382 L 920 318"/>
+    </circle>
+    <circle r="4.5" fill="#34D399" filter="url(#glow)">
+      <animateMotion dur="2.4s" repeatCount="indefinite" path="M 1000 318 L 1114 382"/>
+    </circle>
+
+    <!-- Center Zero-Trust Hub -->
+    <circle cx="960" cy="306" r="54" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5">
+      <animate attributeName="r" values="50;64;50" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.35;0.05;0.35" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="306" r="44" fill="#0F172A" stroke="url(#lineCyan)" stroke-width="2.5" filter="url(#glow)"/>
+    <!-- Shield icon -->
+    <path d="M 960 286 L 976 293 V 306 C 976 317 969 324 960 328 C 951 324 944 317 944 306 V 293 Z" fill="#0EA5E9" fill-opacity="0.18" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 953 306 L 958 311 L 968 300" fill="none" stroke="#E0F2FE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Top Node: Desktop + Local AI -->
+    <rect x="850" y="92" width="220" height="72" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+    <text x="960" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#F8FAFC">Desktop + Local AI</text>
+    <text x="960" y="146" text-anchor="middle" font-size="12" fill="#7DD3FC">Warm Stand By · Own Key</text>
+
+    <!-- Bottom-Left Node: Paired Phone -->
+    <rect x="688" y="376" width="194" height="72" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8"/>
+    <text x="785" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#F8FAFC">Paired Phone</text>
+    <text x="785" y="430" text-anchor="middle" font-size="12" fill="#C4B5FD">6-Digit Pair · Signed</text>
+
+    <!-- Bottom-Right Node: Locked Helper -->
+    <rect x="1038" y="376" width="194" height="72" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+    <text x="1135" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#F8FAFC">Locked Helper</text>
+    <text x="1135" y="430" text-anchor="middle" font-size="12" fill="#6EE7B7">Code Copy · Git · Preview</text>
+  </g>
+</svg>
