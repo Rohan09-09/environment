@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visibility-Private-475569?style=flat-square" alt="Private" />
+  <img src="https://img.shields.io/badge/Visibility-Public-10B981?style=flat-square" alt="Public" />
   <img src="https://img.shields.io/badge/Version-0.6.5-0EA5E9?style=flat-square" alt="Version 0.6.5" />
   <img src="https://img.shields.io/badge/Tokens-540k%20%E2%86%92%2027k%20(-95%25)-10B981?style=flat-square" alt="Token reduction" />
   <img src="https://img.shields.io/badge/Tests-6%2F6%20passing-22C55E?style=flat-square" alt="Tests passing" />
@@ -96,7 +96,7 @@ sequenceDiagram
 
 ## What This Repo Runs (Reference Modules + Tests)
 
-This private reference repo captures Environment's core architecture patterns as **runnable, tested TypeScript** (zero internal credentials, IPs, or proprietary code):
+This reference repo captures Environment's core architecture patterns as **runnable, tested TypeScript** (zero internal credentials, IPs, or proprietary code):
 
 ```text
 environment/

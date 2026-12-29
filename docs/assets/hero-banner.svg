@@ -42,7 +42,7 @@
     <circle cx="94" cy="153" r="4" fill="#10B981">
       <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="108" y="158" font-size="12" font-weight="600" fill="#7DD3FC" letter-spacing="0.8">PRIVATE · v0.6.5</text>
+    <text x="108" y="158" font-size="12" font-weight="600" fill="#7DD3FC" letter-spacing="0.8">PUBLIC · v0.6.5</text>
 
     <text x="74" y="246" font-size="82" font-weight="800" fill="#F8FAFC" letter-spacing="-2.5">environment</text>
     <text x="76" y="294" font-size="24" font-weight="400" fill="#94A3B8">One Screen. Every Server. Zero Wasted Tokens.</text>
